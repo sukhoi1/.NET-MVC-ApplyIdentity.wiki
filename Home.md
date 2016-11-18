@@ -1,8 +1,16 @@
 # Apply Identity
 
-Authentication - validation of credentials provided by users;
-Authorization - restricting access for users who have been authenticated;
+* Authentication - validation of credentials provided by users;
+* Authorization - restricting access for users who have been authenticated (401 - unauthorized);
+* Preserving return url;
+* Cookies - ;
+* HttpContext - ;
+* OWIN context - ;
+* Antiforgery token ();
+* ErrorPage - 404;
+* Seeding db;
 
+* Asp.NET life-cycle: request, events.
 
 
 

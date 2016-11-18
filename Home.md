@@ -1,4 +1,4 @@
-## ApplyIdentity
+## Apply Identity
 
 Authentication - validation of credentials provided by users;
 Authorization - restricting access for users who have been authenticated;

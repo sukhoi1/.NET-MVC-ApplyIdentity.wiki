@@ -6,7 +6,7 @@
 * Cookies - ;
 * HttpContext - ;
 * OWIN context - ;
-* Antiforgery token ();
+* Antiforgery token (MVC, but not Web.API);
 * ErrorPage - 404;
 
 ***

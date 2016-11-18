@@ -11,7 +11,7 @@
 
 ***
 
-* Asp.NET life-cycle: request, events.
+* Asp.NET life-cycles: application life-cycle, request life-cycle (request, event).
 
 * Seeding db;
 

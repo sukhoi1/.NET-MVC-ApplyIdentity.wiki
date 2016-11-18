@@ -2,7 +2,7 @@
 
 * Authentication - validation of credentials provided by users;
 * Authorization - restricting access for users who have been authenticated (401 - unauthorized);
-* Preserving return url;
+* Preserving return url (by adding returnUrl parameter to Get/Post methods, again two params for POST MVC only);
 * Cookies - ;
 * HttpContext - ;
 * OWIN context - ;

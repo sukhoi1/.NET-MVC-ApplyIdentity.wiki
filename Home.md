@@ -8,11 +8,10 @@
 * OWIN context - ;
 * Antiforgery token ();
 * ErrorPage - 404;
-* Seeding db;
 
 * Asp.NET life-cycle: request, events.
 
-
+* Seeding db;
 
 ### Not-constructive, general:
 * Single factor authorization: usr/psw;

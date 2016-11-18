@@ -9,6 +9,8 @@
 * Antiforgery token (MVC, but not Web.API);
 * ErrorPage - 404;
 
+![](https://www.instagram.com/p/BM973X3jBPf/?taken-by=sukhoi_1)
+
 ***
 
 * Asp.NET life-cycles: application life-cycle, request life-cycle (request, event).
